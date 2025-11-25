@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\onedrive - senac - sp\\diego\\uc7\\apiautenticacao\\apiautenticacao\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\onedrive - senac - sp\\diego\\uc7\\apiautenticacao\\apiautenticacao\\models\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:models\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\onedrive - senac - sp\\diego\\uc7\\apiautenticacao\\apiautenticacao\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Models\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Models\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T00:11:35.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T22:42:51.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\OneDrive - SENAC - SP\\Diego\\uc7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T00:54:24.763Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

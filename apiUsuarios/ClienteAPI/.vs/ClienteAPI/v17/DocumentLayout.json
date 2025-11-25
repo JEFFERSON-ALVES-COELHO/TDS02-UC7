@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\migrations\\20251017010904_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:migrations\\20251017010904_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|c:\\users\\jefferson.acoelho\\documents\\uc7\\apiusuarios\\clienteapi\\clienteapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E7575D32-ACEF-4F7B-8036-C2AADE2E3491}|ClienteAPI.csproj|solutionrelative:clienteapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T23:15:17.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T00:42:14.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:00:36.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251017010904_CriacaoInicial.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Migrations\\20251017010904_CriacaoInicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251017010904_CriacaoInicial.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Migrations\\20251017010904_CriacaoInicial.cs",
+              "RelativeToolTip": "Migrations\\20251017010904_CriacaoInicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:09:04.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:27:57.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T23:23:30.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\ClienteAPI.csproj",
+              "RelativeDocumentMoniker": "ClienteAPI.csproj",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\UC7\\apiUsuarios\\ClienteAPI\\ClienteAPI.csproj",
+              "RelativeToolTip": "ClienteAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-16T23:22:28.54Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
