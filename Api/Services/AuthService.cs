@@ -128,7 +128,7 @@ namespace apiAutenticacao.Services
 
             if (usuarioEncontrado != null)
             {
-                bool isValidPassword = Verify(dadosUsuario.NovaSenha, usuarioEncontrado.Senha);
+                bool isValidPassword = Verify(dadosUsuario.SenhaAtual, usuarioEncontrado.Senha);
 
                 if (isValidPassword)
                 {

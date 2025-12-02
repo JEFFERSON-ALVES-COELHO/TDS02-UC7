@@ -18,9 +18,9 @@ namespace apiAutenticacao.Models.DTO
         public string NovaSenha { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "A senha é obrigatória")]
-        [Compare("Senha", ErrorMessage = "As senhas não conferem")]
+        [Compare("NovaSenha", ErrorMessage = "As senhas não conferem")]
         public string ConfirmacaoNovaSenha { get; set; } = string.Empty;
 
     }
-}
+} 
     

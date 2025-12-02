@@ -67,7 +67,7 @@ namespace apiAutenticacao.Controllers
 
 
         }
-        [HttpPut("alterar-senha")]
+        [HttpPatch("alterar-senha")]
         public async Task<IActionResult> AlterarSenha ([FromBody] AlterarSenhaDTO dadosUsuario)
         {
 
