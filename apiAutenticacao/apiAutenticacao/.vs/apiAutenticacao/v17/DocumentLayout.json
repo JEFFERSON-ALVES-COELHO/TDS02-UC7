@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\jefferson.acoelho\\Documents\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\",
+  "WorkspaceRootPath": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\documents\\tds02-uc7\\apiautenticacao\\apiautenticacao\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\documents\\clone\\tds02-uc7\\apiautenticacao\\apiautenticacao\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\documents\\tds02-uc7\\apiautenticacao\\apiautenticacao\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\documents\\clone\\tds02-uc7\\apiautenticacao\\apiautenticacao\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|c:\\users\\jefferson.acoelho\\documents\\clone\\tds02-uc7\\apiautenticacao\\apiautenticacao\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A8AFFF7-E15E-4DEC-A213-D506E1CFEC1F}|apiAutenticacao.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,17 +22,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:20:36.987Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Service\\AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Service\\AuthService.cs",
               "RelativeDocumentMoniker": "Service\\AuthService.cs",
-              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Service\\AuthService.cs",
               "RelativeToolTip": "Service\\AuthService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwC8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-26T00:18:22.482Z",
               "EditorCaption": ""
@@ -37,11 +54,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "UsuariosController.cs",
-              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
-              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\jefferson.acoelho\\Documents\\clone\\TDS02-UC7\\apiAutenticacao\\apiAutenticacao\\Controllers\\UsuariosController.cs",
               "RelativeToolTip": "Controllers\\UsuariosController.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAowFoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwFoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-15T00:54:24.763Z",
               "EditorCaption": ""

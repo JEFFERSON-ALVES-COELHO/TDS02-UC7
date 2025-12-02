@@ -1,5 +1,6 @@
 
 using apiAutenticacao.Data;
+using apiAutenticacao.Services;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -11,8 +12,10 @@ namespace apiAutenticacao
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
 
+            builder.Services.AddScoped<AuthService>();
+
+           
             builder.Services.AddControllers();
 
             builder.Services.AddDbContext<AppDbContext>(
